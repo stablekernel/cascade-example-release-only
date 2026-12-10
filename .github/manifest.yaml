@@ -17,14 +17,3 @@ ci:
               triggers: []
         changelog:
             contributors: true
-    state:
-        release:
-            sha: 6c5b2206afd2ed101d08e0d10766404327da0ad4
-            version: rel-0.1.0
-            committed_at: "2026-12-10T06:50:10Z"
-            committed_by: github-actions[bot]
-    latest_release:
-        version: rel-0.1.0
-        sha: 6c5b2206afd2ed101d08e0d10766404327da0ad4
-        released_on: "2026-12-10T06:50:10Z"
-        released_by: github-actions[bot]
