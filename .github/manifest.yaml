@@ -1,29 +1,30 @@
 ci:
-  config:
-    schema_version: 1
-    trunk_branch: main
-    triggers:
-      - src/**
-    cli_version: v1.3.0-rc.1
-    cli_version_sha: 8aeb4961ab2b736606465f4599d9cfb76a6337e3
-    tag_grammar:
-      prefix: rel-
-    state_token: ${{ secrets.CASCADE_STATE_TOKEN }}
-    manifest_file: .github/manifest.yaml
-    manifest_key: ci
-    builds:
-      - name: lib
-        workflow: .github/workflows/build-lib.yaml
-        triggers: []
-    changelog:
-      contributors: true
-  state:
-    prerelease:
-      sha: 5db010261ddbaf827e788d60a45f3e8ff6bf7630
-      version: rel-0.1.0-rc.0
-      committed_at: "2026-12-28T16:42:15Z"
-      committed_by: joshua-temple
-      builds:
-        lib:
-          sha: 5db010261ddbaf827e788d60a45f3e8ff6bf7630
-          successful_sha: 5db010261ddbaf827e788d60a45f3e8ff6bf7630
+    config:
+        schema_version: 1
+        trunk_branch: main
+        triggers:
+            - src/**
+        cli_version: v1.3.0-rc.1
+        cli_version_sha: 8aeb4961ab2b736606465f4599d9cfb76a6337e3
+        tag_grammar:
+            prefix: rel-
+        state_token: ${{ secrets.CASCADE_STATE_TOKEN }}
+        manifest_file: .github/manifest.yaml
+        manifest_key: ci
+        builds:
+            - name: lib
+              workflow: .github/workflows/build-lib.yaml
+              triggers: []
+        changelog:
+            contributors: true
+    state:
+        release:
+            sha: 5db010261ddbaf827e788d60a45f3e8ff6bf7630
+            version: rel-0.1.0
+            committed_at: "2026-12-28T16:43:13Z"
+            committed_by: github-actions[bot]
+    latest_release:
+        version: rel-0.1.0
+        sha: 5db010261ddbaf827e788d60a45f3e8ff6bf7630
+        released_on: "2026-12-28T16:43:13Z"
+        released_by: github-actions[bot]
